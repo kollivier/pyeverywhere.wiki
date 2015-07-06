@@ -1,4 +1,4 @@
-Adding code to Xcode project: 
+Adding Python wrapper code to Xcode project: 
 https://omz-forums.appspot.com/pythonista/post/6055593106210816
 
 Remote debugging using PonyDebugger:
